@@ -1,6 +1,6 @@
 {
   "schema": "monolith.radar_feed_index/1",
-  "updated_utc": "2026-12-26T17:22:49.910833Z",
+  "updated_utc": "2026-12-26T17:36:11.192658Z",
   "schedule": "23:00 UTC",
   "untrusted_external_data": true,
   "days_available": 1,
@@ -8,8 +8,8 @@
     {
       "date_utc": "2026-12-26",
       "total_scanned": 106,
-      "enriched": 86,
-      "candidate_count": 60,
+      "enriched": 104,
+      "candidate_count": 74,
       "json_path": "feeds/2026-12-26.json",
       "md_path": "feeds/2026-12-26.md"
     }
