@@ -1,0 +1,12 @@
+{
+  "schema": "monolith.radar_sources/1",
+  "sources": [
+    { "id": "trendshift_daily",   "adapter": "trendshift_ssr",       "url": "https://trendshift.io/",                    "enabled": true },
+    { "id": "trendshift_weekly",  "adapter": "trendshift_ssr",       "url": "https://trendshift.io/weekly",              "enabled": true },
+    { "id": "trendshift_monthly", "adapter": "trendshift_ssr",       "url": "https://trendshift.io/monthly",             "enabled": true },
+    { "id": "trendshift_yearly",  "adapter": "trendshift_ssr",       "url": "https://trendshift.io/yearly",              "enabled": true },
+    { "id": "github_daily",       "adapter": "github_trending_html", "url": "https://github.com/trending?since=daily",   "enabled": true },
+    { "id": "github_weekly",      "adapter": "github_trending_html", "url": "https://github.com/trending?since=weekly",  "enabled": true },
+    { "id": "github_monthly",     "adapter": "github_trending_html", "url": "https://github.com/trending?since=monthly", "enabled": true }
+  ]
+}
