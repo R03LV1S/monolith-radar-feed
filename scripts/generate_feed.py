@@ -165,8 +165,8 @@ def main() -> int:
     }
     json_path = FEEDS_DIR / f"{date_utc}.json"
     md_path = FEEDS_DIR / f"{date_utc}.md"
-    json_path.write_text(json.dumps(snapshot, indent=2) + "\n", encoding="utf-8")
-    md_path.write_text(render_md(snapshot), encoding="utf-8")
+    json_path.write_bytes((json.dumps(snapshot, indent=2) + "\n").encode("utf-8"))
+    md_path.write_bytes(render_md(snapshot).encode("utf-8"))
 
     # Rolling index (plain text, newest first, up to 365 days)
     digests = []
