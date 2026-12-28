@@ -81,7 +81,15 @@ When asked to audit a stack or run a radar check:
 
 ---
 
-## 6. Optional: Structured Knowledge-Graph / Research Node Rigor
+## 6. Conflict Precedence, Anti-Reward-Hacking & Output Contract
+- **Precedence order:** `1. safety_and_secret_hygiene` > `2. data_and_contract_integrity` > `3. reproducibility_and_verification` > `4. task_fit_and_correctness` > `5. efficiency_and_latency`. Temporary exceptions (scratch spikes, pre-RFC prototypes, skipped gates) must be marked `revisit_before_merge: true` with an expiry; skipped verification gates must be recorded in `unverified_ledger`.
+- **Operating loop:** (1) `frame_and_bound` → (2) `hypothesize_and_strategize` (2+ options for non-trivial trade-offs) → (3) `execute_surgically` → (4) `adversarially_verify` (`build -> lint -> typecheck -> test -> digest`) → (5) `distill_and_handoff`.
+- **Anti-reward-hacking & loop controls:** Never weaken assertions, delete failing tests, or mock away root bugs to force green checks; never claim pass status without an observed command result; separate observed facts from inferred hypotheses. Max `2` retries per error signature; pivot approach after `3` non-progress turns.
+- **Handoff output contract:** Return `changed_files`, `commands_run`, `not_run`, `unverified_ledger`, `residual_risks`, `assumptions`, and `next_highest_leverage_action`.
+
+---
+
+## 7. Optional: Structured Knowledge-Graph / Research Node Rigor
 For projects that build or expand knowledge graphs, evidence nodes, or research matrices:
 1. **Multi-actor completeness** — enumerate every relevant actor, organization, intermediary, and successor with its role and interest.
 2. **Source & flow tracing** — trace origins, paths, instruments, holding structures, and custody points; quantify where sources quantify.
