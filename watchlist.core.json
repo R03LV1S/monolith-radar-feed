@@ -1,0 +1,48 @@
+{
+  "schema": "monolith.radar.watchlist.core/1",
+  "updated_at": "2026-12-28",
+  "mode": "read_only_manual_review",
+  "auto_install": false,
+  "auto_exec": false,
+  "description": "Universal, public-safe baseline watchlist shared across Monolith users. Never add personal paths, accounts, or private tools here; put personal entries in a local-only watchlist.user.json.",
+  "license_policy": {
+    "permissive": ["MIT", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "ISC", "CC0-1.0", "Unlicense", "0BSD"],
+    "copyleft_isolate": ["AGPL-", "GPL-", "LGPL-"],
+    "copyleft_rule": "Clean-room reference or out-of-process isolated tooling only; never vendor into core crates."
+  },
+  "categories": [
+    {
+      "id": "PERSISTENT_MEMORY",
+      "label": "Local-First Persistent Memory",
+      "prefer": ["local-first", "markdown-or-sqlite", "mcp", "permissive-license"]
+    },
+    {
+      "id": "CODE_GRAPH_MCP",
+      "label": "Code Graph & Indexing MCP Servers",
+      "prefer": ["local-first", "read-only-default", "permissive-license"]
+    },
+    {
+      "id": "CODING_AGENT_CLI",
+      "label": "Coding-Agent CLIs & Harnesses",
+      "prefer": ["active-maintenance", "permissive-license", "standards-based"]
+    },
+    {
+      "id": "STATIC_ANALYSIS",
+      "label": "Language Servers, Linters & Typecheckers",
+      "prefer": ["fast-local-cli", "active-maintenance"]
+    },
+    {
+      "id": "SANDBOX_AND_IPC",
+      "label": "Sandboxed Execution & IPC/UI Verification",
+      "prefer": ["least-privilege", "permissive-license"]
+    },
+    {
+      "id": "DISCOVERY_AND_DOCS",
+      "label": "Opt-In Browser & Documentation Retrieval",
+      "prefer": ["opt-in-egress", "read-only-default", "permissive-license"]
+    }
+  ],
+  "repositories": [],
+  "tracked_tools": [],
+  "replacements": []
+}

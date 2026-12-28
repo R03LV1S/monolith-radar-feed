@@ -1,0 +1,34 @@
+{
+  "schema": "monolith.radar.watchlist.user/1",
+  "description": "Personal, local-only overrides merged on top of watchlist.core.json during manual audits. Copy this file to watchlist.user.json (gitignored) and edit it with your own tools, skills, and plugins.",
+  "ignore": [],
+  "tracked_tools": [
+    {
+      "name": "example-cli",
+      "package": "example-package",
+      "version": "1.0.0",
+      "category": "CODING_AGENT_CLI",
+      "status": "active",
+      "notes": "Replace with a tool you personally use."
+    }
+  ],
+  "repositories": [
+    {
+      "name": "example-repo",
+      "repo_url": "https://github.com/OWNER/REPO",
+      "category": "PERSISTENT_MEMORY",
+      "license": "MIT",
+      "status": "active",
+      "copyleft_isolation_required": false,
+      "notes": "Replace with a repository you want to track."
+    }
+  ],
+  "replacements": [
+    {
+      "retired": "old-tool-name",
+      "replaced_by": "new-tool-name",
+      "category": "PERSISTENT_MEMORY",
+      "reason": "Optional note explaining why you switched (for example: moved to a local-first alternative)."
+    }
+  ]
+}

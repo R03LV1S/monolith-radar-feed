@@ -1,6 +1,6 @@
 # AGENTS.md — Universal Radar & Agent Stack Guide
 
-> **Scope:** Generic, public-safe instructions for any AI coding agent or CLI that reads `AGENTS.md`, `SKILL.md`, and MCP configs when auditing `monolith-radar-feed` and its companion `watchlist.json`. Contains no personal paths, hardware assumptions, tool rosters, or credentials.
+> **Scope:** Generic, public-safe instructions for any AI coding agent or CLI that reads `AGENTS.md`, `SKILL.md`, and MCP configs when auditing `monolith-radar-feed` and its two-layer watchlist (`watchlist.core.json` + optional local `watchlist.user.json`). Contains no personal paths, hardware assumptions, tool rosters, or credentials.
 
 ---
 
@@ -28,7 +28,8 @@
 - **Project instructions:** `AGENTS.md` (keep small; load deeper specs on demand).
 - **Progressive-disclosure skills:** `SKILL.md` (cherry-pick only what is needed; avoid bulk-installing large skill aggregators that inflate context).
 - **Tool transport:** MCP (`stdio` / HTTP) with read-only defaults and explicit capability allowlists.
-- **Tooling categories to track in `watchlist.json`:**
+- **Two-layer watchlist merge:** Load `watchlist.core.json` (shared upstream baseline) first, then merge optional local `watchlist.user.json` (never committed). Entries in `watchlist.user.json` with a matching `name` override `core`; entries listed in `ignore` are skipped from the audit. If `watchlist.user.json` does not exist, audit `core` alone.
+- **Tooling categories to track:**
   - Local-first persistent memory (Markdown / SQLite / MCP)
   - Code-graph & indexing MCP servers
   - Language servers, formatters, linters, and static analyzers
@@ -44,7 +45,7 @@
 
 ---
 
-## 5. Manual Radar Audit Workflow (`watchlist.json` + Latest `feeds/*.json`)
+## 5. Manual Radar Audit Workflow (`watchlist.core.json` + optional `watchlist.user.json` + Latest `feeds/*.json`)
 When asked to audit a stack or run a radar check:
 1. **Stale / Abandoned Projects** — flag tracked repos with no upstream commits/releases for 6+ months or archived status, and note active successors if available.
 2. **Cloud-Pivot / Privacy Regressions** — flag tools that shifted from local-first to mandatory cloud/API-key or ad-supported models.
@@ -57,4 +58,4 @@ When asked to audit a stack or run a radar check:
 - **Replacements Recommended:** `old` → `new` (reason, license, maintenance delta)
 - **Redundancies / Overlap:** entries sharing a category that can be consolidated or dropped
 - **License / Privacy Alerts:** copyleft drift, cloud pivots, or `FLAG_SUSPICIOUS` items
-- **Proposed `watchlist.json` Diff:** exact entries to add, update, or retire (awaiting human approval)
+- **Proposed `watchlist.user.json` Diff:** exact personal entries to add, update, ignore, or retire (awaiting human approval; never auto-edit `watchlist.core.json`)
