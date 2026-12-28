@@ -1,0 +1,461 @@
+{
+  "schema": "monolith.radar.watchlist/1",
+  "updated_at": "2026-12-28",
+  "mode": "read_only_manual_review",
+  "auto_install": false,
+  "auto_exec": false,
+  "description": "Sanitized universal watchlist for manual/opt-in radar audits (stale repos, cloud pivots, overlap/duplicates, and license drift). Zero local paths or credentials.",
+  "tracked_tools": [
+    {
+      "name": "opencode",
+      "package": "@opencode/cli",
+      "version": "2.6.7",
+      "category": "CODING_AGENT_CLI",
+      "status": "active"
+    },
+    {
+      "name": "letta-code",
+      "package": "@letta-ai/letta-code",
+      "version": "0.34.125",
+      "category": "CODING_AGENT_CLI",
+      "status": "active"
+    },
+    {
+      "name": "oh-my-pi",
+      "package": "@oh-my-pi/pi-coding-agent",
+      "version": "19.8.15",
+      "category": "CODING_AGENT_CLI",
+      "status": "active"
+    },
+    {
+      "name": "basic-memory",
+      "package": "basic-memory",
+      "version": "1.1.0",
+      "category": "PERSISTENT_MEMORY",
+      "status": "active"
+    },
+    {
+      "name": "codebase-memory-mcp",
+      "package": "codebase-memory-mcp",
+      "version": null,
+      "category": "CODE_GRAPH_MCP",
+      "status": "active"
+    },
+    {
+      "name": "graphify",
+      "package": "graphify",
+      "version": null,
+      "category": "CODE_GRAPH_MCP",
+      "status": "active"
+    }
+  ],
+  "replacements": [
+    {
+      "retired": "mem0-cloud",
+      "replaced_by": "basic-memory",
+      "category": "PERSISTENT_MEMORY",
+      "reason": "Cloud dependency retired in favor of local-first Markdown + SQLite + MCP memory."
+    },
+    {
+      "retired": "letta (legacy server)",
+      "replaced_by": "letta-code",
+      "category": "CODING_AGENT_CLI",
+      "reason": "Upstream development shifted from legacy server to letta-code."
+    },
+    {
+      "retired": "opencode-ai (v1.19.5)",
+      "replaced_by": "@opencode/cli (v2.6.7)",
+      "category": "CODING_AGENT_CLI",
+      "reason": "Config uses native V2 permissions, plugins, and agents."
+    }
+  ],
+  "repositories": [
+    {
+      "name": "ag-ui",
+      "repo_url": "https://github.com/R03LV1S/ag-ui",
+      "category": "AGENT_UI_PROTOCOL",
+      "license": "MIT",
+      "status": "distilled_skill",
+      "copyleft_isolation_required": false,
+      "notes": "Typed event/HITL approval framing distilled in rust-tauri-py-sidecar"
+    },
+    {
+      "name": "Argus",
+      "repo_url": "https://github.com/R03LV1S/Argus",
+      "category": "RUST_SYS_MONITOR",
+      "license": "AGPL-3.0",
+      "status": "isolated_clean_room",
+      "copyleft_isolation_required": true,
+      "notes": "AGPL-3.0 Windows task manager \u2014 clean-room reference only"
+    },
+    {
+      "name": "ARTEX",
+      "repo_url": "https://github.com/R03LV1S/ARTEX",
+      "category": "EVIDENCE_SEC_AUDIT",
+      "license": "AGPL-3.0",
+      "status": "isolated_clean_room",
+      "copyleft_isolation_required": true,
+      "notes": "AGPL-3.0 pentest harness \u2014 clean-room reference only"
+    },
+    {
+      "name": "awesome-design-md",
+      "repo_url": "https://github.com/R03LV1S/awesome-design-md",
+      "category": "DESIGN_MD_TOKENS",
+      "license": "UNKNOWN",
+      "status": "distilled_skill",
+      "copyleft_isolation_required": false,
+      "notes": "Already distilled in ui-ux-glass-tokens"
+    },
+    {
+      "name": "Claude-BugHunter",
+      "repo_url": "https://github.com/R03LV1S/Claude-BugHunter",
+      "category": "AUDIT_REDTEAM_SKILLS",
+      "license": "MIT",
+      "status": "distilled_skill",
+      "copyleft_isolation_required": false,
+      "notes": "Already distilled in hybrid-audit-redteam"
+    },
+    {
+      "name": "Claude-Red",
+      "repo_url": "https://github.com/R03LV1S/Claude-Red",
+      "category": "OFFENSIVE_SEC_SKILLS",
+      "license": "MIT",
+      "status": "distilled_skill",
+      "copyleft_isolation_required": false,
+      "notes": "Already distilled in hybrid-audit-redteam"
+    },
+    {
+      "name": "context-mode",
+      "repo_url": "https://github.com/R03LV1S/context-mode",
+      "category": "CONTEXT_QUOTA_SAVER",
+      "license": "NOASSERTION",
+      "status": "distilled_skill",
+      "copyleft_isolation_required": false,
+      "notes": "Already distilled as ctx_fts5.py in context-quota-fts5"
+    },
+    {
+      "name": "demolab",
+      "repo_url": "https://github.com/R03LV1S/demolab",
+      "category": "NEW_2026_12",
+      "license": "Apache-2.0",
+      "status": "installed_plugin",
+      "copyleft_isolation_required": false,
+      "notes": "Native plugin.json + 4 Gemini DemoLab skills installed"
+    },
+    {
+      "name": "ffmpeg-skill",
+      "repo_url": "https://github.com/R03LV1S/ffmpeg-skill",
+      "category": "MEDIA_DSP_MCP",
+      "license": "UNKNOWN",
+      "status": "distilled_skill",
+      "copyleft_isolation_required": false,
+      "notes": "Already distilled in ui-ux-glass-tokens"
+    },
+    {
+      "name": "freefall",
+      "repo_url": "https://github.com/R03LV1S/freefall",
+      "category": "VOICE_SCREEN_AGENT",
+      "license": "MIT",
+      "status": "active_reference",
+      "copyleft_isolation_required": false,
+      "notes": "Source inspiration for Pilot/Freefall; bridge staged in staging"
+    },
+    {
+      "name": "garak",
+      "repo_url": "https://github.com/R03LV1S/garak",
+      "category": "LLM_VULN_SCANNER",
+      "license": "Apache-2.0",
+      "status": "distilled_skill",
+      "copyleft_isolation_required": false,
+      "notes": "Already distilled in hybrid-audit-redteam"
+    },
+    {
+      "name": "GNM",
+      "repo_url": "https://github.com/R03LV1S/GNM",
+      "category": "PARAMETRIC_AVATAR",
+      "license": "UNKNOWN",
+      "status": "active",
+      "copyleft_isolation_required": false,
+      "notes": "Already integrated in V2 fitted_face pipeline"
+    },
+    {
+      "name": "heretic",
+      "repo_url": "https://github.com/R03LV1S/heretic",
+      "category": "ABLITERATION_ANTI_SLOP",
+      "license": "AGPL-3.0",
+      "status": "isolated_clean_room",
+      "copyleft_isolation_required": true,
+      "notes": "AGPL-3.0 weight editing \u2014 isolated out-of-process only"
+    },
+    {
+      "name": "hermes-agent",
+      "repo_url": "https://github.com/R03LV1S/hermes-agent",
+      "category": "PERSISTENT_AGENT_LOOP",
+      "license": "NOASSERTION",
+      "status": "candidate_phase2",
+      "copyleft_isolation_required": false,
+      "notes": "Persistent agent loop + hermes_tools_mcp_server.py reference"
+    },
+    {
+      "name": "hindsight",
+      "repo_url": "https://github.com/R03LV1S/hindsight",
+      "category": "EPISODIC_MEMORY",
+      "license": "MIT",
+      "status": "candidate_phase2",
+      "copyleft_isolation_required": false,
+      "notes": "Episodic memory + mcp_local.py candidate for V2 memory service"
+    },
+    {
+      "name": "immich",
+      "repo_url": "https://github.com/R03LV1S/immich",
+      "category": "NEW_2026_12",
+      "license": "AGPL-3.0",
+      "status": "isolated_clean_room",
+      "copyleft_isolation_required": true,
+      "notes": "AGPL-3.0 media manager \u2014 off-scope; never vendor"
+    },
+    {
+      "name": "Intel-Arc-Pro-B70-Control-Center",
+      "repo_url": "https://github.com/R03LV1S/Intel-Arc-Pro-B70-Control-Center",
+      "category": "OWN_SILICON",
+      "license": "OWN",
+      "status": "distilled_skill",
+      "copyleft_isolation_required": false,
+      "notes": "Already distilled in intel-arc-b70-silicon"
+    },
+    {
+      "name": "jcode",
+      "repo_url": "https://github.com/R03LV1S/jcode",
+      "category": "RUST_AGENT_HARNESS",
+      "license": "MIT",
+      "status": "candidate_phase2",
+      "copyleft_isolation_required": false,
+      "notes": "Rust coding agent harness + src/cli/mcp.rs reference"
+    },
+    {
+      "name": "knolo-core",
+      "repo_url": "https://github.com/R03LV1S/knolo-core",
+      "category": "KNOWLEDGE_IMAGE_CAS",
+      "license": "Apache-2.0",
+      "status": "distilled_skill",
+      "copyleft_isolation_required": false,
+      "notes": "Digest-pinned receipts absorbed into context-quota-fts5"
+    },
+    {
+      "name": "letta-code",
+      "repo_url": "https://github.com/R03LV1S/letta-code",
+      "category": "CODING_AGENT_CLI",
+      "license": "Apache-2.0",
+      "status": "installed_cli",
+      "copyleft_isolation_required": false,
+      "notes": "Installed globally as @letta-ai/letta-code@0.34.125; cherry-pick memory-block/skill patterns only"
+    },
+    {
+      "name": "litellm",
+      "repo_url": "https://github.com/R03LV1S/litellm",
+      "category": "RUST_PY_GATEWAY",
+      "license": "MIT",
+      "status": "distilled_skill",
+      "copyleft_isolation_required": false,
+      "notes": "Boundary crate/error/redaction rules distilled in rust-tauri-py-sidecar"
+    },
+    {
+      "name": "live-weights",
+      "repo_url": "https://github.com/R03LV1S/live-weights",
+      "category": "SELF_EDITING_WEIGHTS",
+      "license": "UNKNOWN",
+      "status": "distilled_skill",
+      "copyleft_isolation_required": false,
+      "notes": "Already distilled in intel-arc-b70-silicon"
+    },
+    {
+      "name": "magnitude",
+      "repo_url": "https://github.com/R03LV1S/magnitude",
+      "category": "RUST_INFERENCE",
+      "license": "Apache-2.0",
+      "status": "active_reference",
+      "copyleft_isolation_required": false,
+      "notes": "GPU/RAM/SSD split inference patterns distilled in intel-arc-b70-silicon"
+    },
+    {
+      "name": "mlflow",
+      "repo_url": "https://github.com/R03LV1S/mlflow",
+      "category": "NEW_2026_12",
+      "license": "Apache-2.0",
+      "status": "distilled_skill",
+      "copyleft_isolation_required": false,
+      "notes": "feature-verify SKILL.md absorbed into r03lv1s-sovereign-foundry"
+    },
+    {
+      "name": "monty",
+      "repo_url": "https://github.com/R03LV1S/monty",
+      "category": "RUST_SANDBOX",
+      "license": "MIT",
+      "status": "pinned",
+      "copyleft_isolation_required": false,
+      "notes": "Already pinned at commit 96f3a8edaf3fe794255a9a24c73f5b63a19c9e2a"
+    },
+    {
+      "name": "NoModem",
+      "repo_url": "https://github.com/R03LV1S/NoModem",
+      "category": "SDR_RF_EXTREMITY",
+      "license": "AGPL-3.0",
+      "status": "isolated_clean_room",
+      "copyleft_isolation_required": true,
+      "notes": "AGPL-3.0 ESP32 SDR \u2014 off-scope"
+    },
+    {
+      "name": "oh-my-pi",
+      "repo_url": "https://github.com/R03LV1S/oh-my-pi",
+      "category": "CODING_AGENT_CLI",
+      "license": "MIT",
+      "status": "installed_cli",
+      "copyleft_isolation_required": false,
+      "notes": "Installed globally as @oh-my-pi/pi-coding-agent@19.8.15; IDE-wired coding agent patterns"
+    },
+    {
+      "name": "onomondo-uicc",
+      "repo_url": "https://github.com/R03LV1S/onomondo-uicc",
+      "category": "SOFTSIM_IDENTITY",
+      "license": "AGPL-3.0",
+      "status": "isolated_clean_room",
+      "copyleft_isolation_required": true,
+      "notes": "AGPL-3.0 softSIM \u2014 off-scope"
+    },
+    {
+      "name": "open-code-review",
+      "repo_url": "https://github.com/R03LV1S/open-code-review",
+      "category": "AGY_NATIVE_REVIEW",
+      "license": "Apache-2.0",
+      "status": "installed_plugin",
+      "copyleft_isolation_required": false,
+      "notes": "Native .antigravity-plugin + 2 SKILL.md installed"
+    },
+    {
+      "name": "OpenHack",
+      "repo_url": "https://github.com/R03LV1S/OpenHack",
+      "category": "PENTEST_HARNESS_REF",
+      "license": "AGPL-3.0",
+      "status": "isolated_clean_room",
+      "copyleft_isolation_required": true,
+      "notes": "AGPL-3.0 pentest harness \u2014 off-scope"
+    },
+    {
+      "name": "openui",
+      "repo_url": "https://github.com/R03LV1S/openui",
+      "category": "NEW_2026_12",
+      "license": "MIT",
+      "status": "distilled_skill",
+      "copyleft_isolation_required": false,
+      "notes": "Read-only default MCP binding, collision refusal & MCP 1.x/2.0 interop absorbed"
+    },
+    {
+      "name": "OpenUltron",
+      "repo_url": "https://github.com/R03LV1S/OpenUltron",
+      "category": "NEW_2026_12",
+      "license": "Apache-2.0",
+      "status": "distilled_skill",
+      "copyleft_isolation_required": false,
+      "notes": "LoopGuard, Pilot abort invariants, modular security & MCP patterns absorbed"
+    },
+    {
+      "name": "reverse-api-engineer",
+      "repo_url": "https://github.com/R03LV1S/reverse-api-engineer",
+      "category": "NEW_2026_12",
+      "license": "MIT",
+      "status": "distilled_skill",
+      "copyleft_isolation_required": false,
+      "notes": "SKILL.md absorbed into r03lv1s-sovereign-foundry"
+    },
+    {
+      "name": "rune",
+      "repo_url": "https://github.com/R03LV1S/rune",
+      "category": "NEW_2026_12",
+      "license": "MIT",
+      "status": "distilled_skill",
+      "copyleft_isolation_required": false,
+      "notes": "Named-pipe validation, 1M/8M MCP stdio caps, headless UI inspection absorbed"
+    },
+    {
+      "name": "sandbox-runtime",
+      "repo_url": "https://github.com/R03LV1S/sandbox-runtime",
+      "category": "OS_SANDBOX",
+      "license": "Apache-2.0",
+      "status": "pinned",
+      "copyleft_isolation_required": false,
+      "notes": "Already pinned at commit 47408b1994099a3c42dbb849e95d225dbfabaf2b"
+    },
+    {
+      "name": "Skills_001",
+      "repo_url": "https://github.com/R03LV1S/Skills_001",
+      "category": "VISUAL_3D_SHADER_SKILLS",
+      "license": "UNKNOWN",
+      "status": "distilled_skill",
+      "copyleft_isolation_required": false,
+      "notes": "Already distilled in ui-ux-glass-tokens"
+    },
+    {
+      "name": "superpowers",
+      "repo_url": "https://github.com/R03LV1S/superpowers",
+      "category": "AGY_NATIVE_WORKFLOW",
+      "license": "MIT",
+      "status": "installed_plugin",
+      "copyleft_isolation_required": false,
+      "notes": "Native .antigravity-plugin + 13 skills installed; 2 subagent skills skipped (INV-QUOTA-01)"
+    },
+    {
+      "name": "t3code",
+      "repo_url": "https://github.com/R03LV1S/t3code",
+      "category": "NEW_2026_12",
+      "license": "MIT",
+      "status": "candidate_phase2",
+      "copyleft_isolation_required": false,
+      "notes": "Mobile/remote agent control UX reference"
+    },
+    {
+      "name": "tailremote",
+      "repo_url": "https://github.com/R03LV1S/tailremote",
+      "category": "NATIVE_REMOTE_HOST",
+      "license": "AGPL-3.0",
+      "status": "isolated_clean_room",
+      "copyleft_isolation_required": true,
+      "notes": "AGPL-3.0 remote host \u2014 clean-room reference only"
+    },
+    {
+      "name": "TikTokWizard",
+      "repo_url": "https://github.com/R03LV1S/TikTokWizard",
+      "category": "OWN_V2_TEMPLATE",
+      "license": "OWN",
+      "status": "distilled_skill",
+      "copyleft_isolation_required": false,
+      "notes": "Already distilled in rust-tauri-py-sidecar"
+    },
+    {
+      "name": "ui-ux-pro-max-skill",
+      "repo_url": "https://github.com/R03LV1S/ui-ux-pro-max-skill",
+      "category": "UI_UX_DESIGN_INTEL",
+      "license": "MIT",
+      "status": "distilled_skill",
+      "copyleft_isolation_required": false,
+      "notes": "Already distilled in ui-ux-glass-tokens"
+    },
+    {
+      "name": "VoiceStudio",
+      "repo_url": "https://github.com/R03LV1S/VoiceStudio",
+      "category": "LOCAL_VOICE_ENGINE",
+      "license": "AGPL-3.0",
+      "status": "isolated_clean_room",
+      "copyleft_isolation_required": true,
+      "notes": "AGPL-3.0 voice engine \u2014 clean-room reference only; V2 uses OmniVoice"
+    },
+    {
+      "name": "zword",
+      "repo_url": "https://github.com/R03LV1S/zword",
+      "category": "RUST_BINARY_AUDIT",
+      "license": "Apache-2.0",
+      "status": "distilled_skill",
+      "copyleft_isolation_required": false,
+      "notes": "Already distilled in hybrid-audit-redteam + zword-mcp available on demand"
+    }
+  ]
+}

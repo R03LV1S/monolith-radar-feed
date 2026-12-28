@@ -7,6 +7,8 @@ Public, read-only, plain-text daily open-source discovery feed generated automat
 - `feeds/YYYY-MM-DD.md` — human-readable summary.
 - `index.json` — rolling index of available daily snapshots.
 - `sha256sums.txt` — SHA-256 integrity manifest covering `index.json` and `feeds/*.{json,md}`.
+- `AGENTS.md` — sanitized universal audit guide (read-only checks for stale repos, cloud pivots, overlap, and license drift).
+- `watchlist.json` — sanitized metadata watchlist (`monolith.radar.watchlist/1`) with tracked tools, replacement history, and repository statuses (zero local paths or credentials).
 
 ## Safety Contract
 - All external repository names, URLs, and descriptions are tagged `"untrusted_external_data": true`.
