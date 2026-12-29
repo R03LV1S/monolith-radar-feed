@@ -104,13 +104,14 @@ def render_md(snapshot: dict[str, Any]) -> str:
         f"- Generated: `{snapshot['generated_utc']}` | Unique repos: **{snapshot['total_scanned']}** | Enriched: **{snapshot['enriched']}**",
         "- Read-only metadata only. All external text is untrusted data.",
         "",
-        "| Disposition | Repo | Lang | License | Stars/Forks | Sources | Description |",
-        "|---|---|---|---|---|---|---|",
+        "| Disposition | Repo | URL | Description | Lang | License | Stars/Forks | Sources |",
+        "|---|---|---|---|---|---|---|---|",
     ]
     for r in snapshot["candidates"][:40]:
+        url = r.get("url") or f"https://github.com/{r['repo']}"
         lines.append(
-            f"| `{r['disposition']}` | `{r['repo']}` | {r['lang']} | `{r['license']}` | "
-            f"{r['stars']}/{r['forks']} | {','.join(r['sources'])} | {r['description'][:90]} |"
+            f"| `{r['disposition']}` | `{r['repo']}` | {url} | {r['description'][:90]} | "
+            f"{r['lang']} | `{r['license']}` | {r['stars']}/{r['forks']} | {','.join(r['sources'])} |"
         )
     lines.append("")
     return "\n".join(lines)
