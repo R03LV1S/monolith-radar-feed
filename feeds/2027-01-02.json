@@ -1,0 +1,2379 @@
+{
+  "schema": "monolith.radar_feed_day/1",
+  "date_utc": "2027-01-02",
+  "generated_utc": "2027-01-02T03:00:03.347886Z",
+  "schedule": "23:00 UTC",
+  "total_scanned": 94,
+  "enriched": 94,
+  "meta_errors": 0,
+  "page_errors": {},
+  "untrusted_external_data": true,
+  "candidates": [
+    {
+      "repo": "stablyai/orca",
+      "url": "https://github.com/stablyai/orca",
+      "lang": "TypeScript",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 230041,
+      "forks": 15068,
+      "pushed": "2027-01-02",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "topics": [
+        "ade",
+        "agent-ide",
+        "ai-agents",
+        "automation",
+        "bot",
+        "claude-code",
+        "codex",
+        "ghostty",
+        "grok-bot",
+        "hermes-agent"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_weekly",
+        "trendshift_monthly",
+        "trendshift_yearly",
+        "github_monthly"
+      ]
+    },
+    {
+      "repo": "anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "lang": "C",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 36019,
+      "forks": 1880,
+      "pushed": "2027-01-02",
+      "description": "A stupidly fast language for building anything.",
+      "topics": [
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_daily",
+        "trendshift_weekly",
+        "trendshift_monthly",
+        "trendshift_yearly"
+      ]
+    },
+    {
+      "repo": "poteto/brainmaxxing",
+      "url": "https://github.com/poteto/brainmaxxing",
+      "lang": "Python",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 3901,
+      "forks": 279,
+      "pushed": "2026-02-27",
+      "description": "stupid simple persistent memory and skill improvement",
+      "topics": [],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_daily",
+        "trendshift_weekly",
+        "trendshift_monthly",
+        "trendshift_yearly"
+      ]
+    },
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "lang": "Shell",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 364965,
+      "forks": 30857,
+      "pushed": "2026-12-28",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "topics": [],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_daily",
+        "trendshift_weekly",
+        "github_daily"
+      ]
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "license_class": "PERMISSIVE",
+      "stars": 34340,
+      "forks": 6071,
+      "pushed": "2027-01-02",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "topics": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "aof",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_weekly",
+        "github_weekly",
+        "github_monthly"
+      ]
+    },
+    {
+      "repo": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "lang": "Python",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 16755,
+      "forks": 1352,
+      "pushed": "2027-01-01",
+      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antig",
+      "topics": [
+        "2d-game",
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "game-assets",
+        "game-development",
+        "gamedev",
+        "gemini"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_weekly",
+        "github_weekly",
+        "github_monthly"
+      ]
+    },
+    {
+      "repo": "dkaraush/tinyasr",
+      "url": "https://github.com/dkaraush/tinyasr",
+      "lang": "HTML",
+      "license": "Apache-2.0",
+      "license_class": "PERMISSIVE",
+      "stars": 16300,
+      "forks": 1796,
+      "pushed": "2027-01-01",
+      "description": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30\u201338 MiB per model) for 75 languages to every device \u2014 mobile, des",
+      "topics": [
+        "english",
+        "farsi",
+        "italian",
+        "khmer",
+        "model",
+        "persian",
+        "portuguese",
+        "rust",
+        "spanish",
+        "speech"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_weekly",
+        "trendshift_monthly",
+        "trendshift_yearly"
+      ]
+    },
+    {
+      "repo": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "lang": "Python",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 5355,
+      "forks": 272,
+      "pushed": "2027-01-01",
+      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "topics": [
+        "2d-graphics",
+        "agent-skills",
+        "ai-agents",
+        "aseprite",
+        "claude-code",
+        "codex",
+        "dynamic-lighting",
+        "game-art",
+        "game-development",
+        "gamedev"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_weekly",
+        "trendshift_monthly",
+        "trendshift_yearly"
+      ]
+    },
+    {
+      "repo": "colombo-77/Trapman",
+      "url": "https://github.com/colombo-77/Trapman",
+      "lang": "JavaScript",
+      "license": "Apache-2.0",
+      "license_class": "PERMISSIVE",
+      "stars": 2522,
+      "forks": 346,
+      "pushed": "2027-01-01",
+      "description": "Endless honeypot maze for AI attack agents",
+      "topics": [
+        "ai-agents",
+        "ai-security",
+        "cyber-deception",
+        "cybersecurity",
+        "deception",
+        "honeynet",
+        "honeypot",
+        "nodejs",
+        "tarpit",
+        "threat-intelligence"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_daily",
+        "trendshift_monthly",
+        "trendshift_yearly"
+      ]
+    },
+    {
+      "repo": "yasirnoori/unslop-dashboard",
+      "url": "https://github.com/yasirnoori/unslop-dashboard",
+      "lang": "CSS",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 1239,
+      "forks": 69,
+      "pushed": "2026-12-31",
+      "description": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+      "topics": [],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_daily",
+        "trendshift_monthly",
+        "trendshift_yearly"
+      ]
+    },
+    {
+      "repo": "iagoesteevezz/toysRust",
+      "url": "https://github.com/iagoesteevezz/toysRust",
+      "lang": "Rust",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 1148,
+      "forks": 39,
+      "pushed": "2027-01-02",
+      "description": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
+      "topics": [
+        "color-picker",
+        "command-palette",
+        "fancyzones",
+        "keyboard-remapping",
+        "launcher",
+        "lightweight",
+        "microsoft",
+        "ocr",
+        "open-source",
+        "powertoys"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_daily",
+        "trendshift_monthly",
+        "trendshift_yearly"
+      ]
+    },
+    {
+      "repo": "Accio-org/SkyCUA",
+      "url": "https://github.com/Accio-org/SkyCUA",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "license_class": "PERMISSIVE",
+      "stars": 1142,
+      "forks": 77,
+      "pushed": "2026-12-31",
+      "description": "\u26a1 SkyCUA | Real-time computer use \u2014 act fast, think when needed.",
+      "topics": [],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_daily",
+        "trendshift_monthly",
+        "trendshift_yearly"
+      ]
+    },
+    {
+      "repo": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "lang": "Python",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 132242,
+      "forks": 11877,
+      "pushed": "2026-12-28",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu \u2014 one CLI, zero API fees.",
+      "topics": [
+        "agent-infrastructure",
+        "ai-agent",
+        "ai-search",
+        "automation",
+        "bilibili",
+        "claude-code",
+        "cli",
+        "cursor",
+        "free-api",
+        "llm-tools"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_weekly",
+        "github_weekly"
+      ]
+    },
+    {
+      "repo": "unslothai/unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "license_class": "PERMISSIVE",
+      "stars": 86633,
+      "forks": 8134,
+      "pushed": "2027-01-02",
+      "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+      "topics": [
+        "agent",
+        "ai",
+        "chatgpt",
+        "deepseek",
+        "fine-tuning",
+        "gemma",
+        "image-generation",
+        "llama",
+        "llm",
+        "llms"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_daily",
+        "github_monthly"
+      ]
+    },
+    {
+      "repo": "hindsightai/hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "lang": "Python",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 79042,
+      "forks": 9580,
+      "pushed": "2027-01-01",
+      "description": "Hindsight: Agent Memory That Learns",
+      "topics": [
+        "agentic-ai",
+        "agents",
+        "ai-memory",
+        "memory"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_monthly",
+        "trendshift_yearly"
+      ]
+    },
+    {
+      "repo": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "lang": "Python",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 25301,
+      "forks": 3241,
+      "pushed": "2027-01-02",
+      "description": "\ud83d\udce1 Your personal AI news radar. Less noise, more signal. | \u7528 AI \u6784\u5efa\u4f60\u4e13\u5c5e\u7684\u65b0\u95fb\u96f7\u8fbe",
+      "topics": [
+        "aggregator",
+        "feishu-bot",
+        "llm",
+        "mcp",
+        "news",
+        "openclaw",
+        "personal-assistant",
+        "python",
+        "webhook"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_weekly",
+        "github_monthly"
+      ]
+    },
+    {
+      "repo": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "lang": "Python",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 18457,
+      "forks": 1697,
+      "pushed": "2027-01-01",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "topics": [],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_weekly",
+        "github_monthly"
+      ]
+    },
+    {
+      "repo": "cloudflare/computer",
+      "url": "https://github.com/cloudflare/computer",
+      "lang": "TypeScript",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 11124,
+      "forks": 671,
+      "pushed": "2026-12-30",
+      "description": "Give your agent a computer \ud83d\udc7e",
+      "topics": [],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_daily",
+        "trendshift_monthly"
+      ]
+    },
+    {
+      "repo": "usemoss/moss",
+      "url": "https://github.com/usemoss/moss",
+      "lang": "Python",
+      "license": "BSD-2-Clause",
+      "license_class": "PERMISSIVE",
+      "stars": 7901,
+      "forks": 3376,
+      "pushed": "2027-01-01",
+      "description": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
+      "topics": [
+        "ai-agents",
+        "ai-infra",
+        "inference",
+        "llm",
+        "openai-compatible",
+        "real-time",
+        "voice-ai"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_monthly",
+        "trendshift_yearly"
+      ]
+    },
+    {
+      "repo": "NVIDIA/SkillEvaluator",
+      "url": "https://github.com/NVIDIA/SkillEvaluator",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "license_class": "PERMISSIVE",
+      "stars": 5949,
+      "forks": 526,
+      "pushed": "2027-01-02",
+      "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent eva",
+      "topics": [
+        "agent-evaluation",
+        "agent-plugins",
+        "agent-security",
+        "agent-skills",
+        "agentic-ai",
+        "ai-agents",
+        "benchmark",
+        "ci-templates",
+        "claude-code",
+        "codex"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_daily",
+        "github_daily"
+      ]
+    },
+    {
+      "repo": "mino-minomushi/NatuPy",
+      "url": "https://github.com/mino-minomushi/NatuPy",
+      "lang": "Python",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 2566,
+      "forks": 248,
+      "pushed": "2027-01-01",
+      "description": "\u81ea\u7136\u306a\u4e73\u63fa\u308c\u3092\u3001\u79d1\u5b66\u3059\u308b\u3002Natural Breast Motion Physics in Python",
+      "topics": [],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_monthly",
+        "trendshift_yearly"
+      ]
+    },
+    {
+      "repo": "anomalyco/bleed",
+      "url": "https://github.com/anomalyco/bleed",
+      "lang": "-",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 2143,
+      "forks": 121,
+      "pushed": "2027-01-02",
+      "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "topics": [
+        "blood",
+        "design-tool",
+        "graphics-editor",
+        "local-first",
+        "mcp",
+        "photo-editor",
+        "webassembly",
+        "webgpu"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_monthly",
+        "trendshift_yearly"
+      ]
+    },
+    {
+      "repo": "hindsightai/flywheel",
+      "url": "https://github.com/hindsightai/flywheel",
+      "lang": "TypeScript",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 2012,
+      "forks": 436,
+      "pushed": "2026-12-31",
+      "description": "Hindsight Flywheel: A memory-first agentic operating system.",
+      "topics": [
+        "agent-memory",
+        "agent-orchestration",
+        "agent-skill",
+        "agentic-ai",
+        "agentic-workflow",
+        "ai-agents",
+        "ai-engineering",
+        "ai-governance",
+        "ai-tools",
+        "autonomous-agents"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_monthly",
+        "trendshift_yearly"
+      ]
+    },
+    {
+      "repo": "microsoft/TRELLIS.3",
+      "url": "https://github.com/microsoft/TRELLIS.3",
+      "lang": "Python",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 1001,
+      "forks": 47,
+      "pushed": "2026-12-31",
+      "description": "",
+      "topics": [],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_monthly",
+        "trendshift_yearly"
+      ]
+    },
+    {
+      "repo": "di404/lvdou-tts",
+      "url": "https://github.com/di404/lvdou-tts",
+      "lang": "Python",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 506,
+      "forks": 38,
+      "pushed": "2027-01-01",
+      "description": "\u7eff\u8c46 TTS \u2014 89 KB \u7684\u4e2d\u6587\u795e\u7ecf\u7f51\u7edc\u8bed\u97f3\u5408\u6210\uff0c\u5728\u6d4f\u89c8\u5668\u91cc\u79bb\u7ebf\u8fd0\u884c",
+      "topics": [],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_monthly",
+        "trendshift_yearly"
+      ]
+    },
+    {
+      "repo": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "lang": "TypeScript",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 519594,
+      "forks": 122569,
+      "pushed": "2026-12-30",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "android",
+        "blood",
+        "claude-code",
+        "cli",
+        "cpp",
+        "dsh-plugin",
+        "html",
+        "java"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_weekly"
+      ]
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "lang": "Python",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 178024,
+      "forks": 18379,
+      "pushed": "2027-01-01",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "topics": [
+        "ai-skills",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "codex",
+        "command-line",
+        "copilot",
+        "cursor-ai",
+        "html5",
+        "kiro"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_weekly"
+      ]
+    },
+    {
+      "repo": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "lang": "-",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 150400,
+      "forks": 15876,
+      "pushed": "2026-12-21",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "topics": [
+        "awesome-list",
+        "design-md",
+        "design-system",
+        "design-tokens",
+        "figma",
+        "landing-page",
+        "vibe-coding",
+        "vibe-design",
+        "vibecoding"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_monthly"
+      ]
+    },
+    {
+      "repo": "pingdotgg/t3code",
+      "url": "https://github.com/pingdotgg/t3code",
+      "lang": "TypeScript",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 120626,
+      "forks": 19537,
+      "pushed": "2027-01-02",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "topics": [
+        "agent-orchestration",
+        "agents",
+        "ai",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "code",
+        "vibe-coding"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_weekly"
+      ]
+    },
+    {
+      "repo": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "lang": "Python",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 88640,
+      "forks": 12701,
+      "pushed": "2027-01-02",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take ",
+      "topics": [
+        "agent",
+        "agentic",
+        "agentic-framework",
+        "agentic-workflow",
+        "ai",
+        "ai-agents",
+        "deep-research",
+        "harness",
+        "langchain",
+        "langgraph"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_weekly"
+      ]
+    },
+    {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "lang": "HTML",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 77591,
+      "forks": 7438,
+      "pushed": "2027-01-01",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "topics": [
+        "agentic-ai",
+        "agentic-coding",
+        "agentic-engineering",
+        "agentic-workflow",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "best-practices",
+        "boris",
+        "claude"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_monthly"
+      ]
+    },
+    {
+      "repo": "LadybirdBrowser/ladybird",
+      "url": "https://github.com/LadybirdBrowser/ladybird",
+      "lang": "Rust",
+      "license": "BSD-2-Clause",
+      "license_class": "PERMISSIVE",
+      "stars": 73654,
+      "forks": 3563,
+      "pushed": "2027-01-02",
+      "description": "Truly independent web browser",
+      "topics": [
+        "browser",
+        "browser-engine"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_daily"
+      ]
+    },
+    {
+      "repo": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "lang": "Python",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 56259,
+      "forks": 8079,
+      "pushed": "2027-01-02",
+      "description": "4,077+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "topics": [
+        "agent-skills",
+        "agentic-skills",
+        "ai-agent-skills",
+        "ai-agents",
+        "ai-coding",
+        "ai-workflows",
+        "antigravity",
+        "antigravity-skills",
+        "claude-code",
+        "claude-code-skills"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_monthly"
+      ]
+    },
+    {
+      "repo": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "license_class": "PERMISSIVE",
+      "stars": 47289,
+      "forks": 5336,
+      "pushed": "2026-11-09",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "topics": [
+        "audio",
+        "deeplearning",
+        "minicpm",
+        "multilingual",
+        "python",
+        "pytorch",
+        "speech",
+        "speech-synthesis",
+        "text-to-speech",
+        "tts"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_weekly"
+      ]
+    },
+    {
+      "repo": "soxoj/maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "lang": "Python",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 43829,
+      "forks": 3631,
+      "pushed": "2027-01-01",
+      "description": "\ud83d\udd75\ufe0f\u200d\u2642\ufe0f Collect a dossier on a person by username from 30K websites",
+      "topics": [
+        "cli",
+        "cybersecurity",
+        "identification",
+        "information-gathering",
+        "infosec",
+        "investigation",
+        "open-source",
+        "osint",
+        "osint-framework",
+        "osint-python"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_daily"
+      ]
+    },
+    {
+      "repo": "AlexsJones/llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "lang": "Rust",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 42512,
+      "forks": 2815,
+      "pushed": "2027-01-01",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "topics": [
+        "gguf",
+        "llm",
+        "localai",
+        "mlx",
+        "skill",
+        "unsloth"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_daily"
+      ]
+    },
+    {
+      "repo": "thesysdev/openui",
+      "url": "https://github.com/thesysdev/openui",
+      "lang": "TypeScript",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 29449,
+      "forks": 1900,
+      "pushed": "2026-12-28",
+      "description": "The Open Standard for Generative UI",
+      "topics": [
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
+        "llm",
+        "mastra",
+        "react"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_monthly"
+      ]
+    },
+    {
+      "repo": "langbot-app/LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "license_class": "PERMISSIVE",
+      "stars": 28459,
+      "forks": 2666,
+      "pushed": "2027-01-02",
+      "description": "AI agents that work in your chats - \u8ba9 AI \u5728\u5bf9\u8bdd\u91cc\u5e72\u6d3b / Workflow\u3001Agent\u3001Knowledge\u3001Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(\u4f01\u4e1a\u5fae\u4fe1, \u4f01\u5fae\u667a\u80fd\u673a\u5668\u4eba, \u516c\u4f17\u53f7) / \u98de\u4e66 / \u9489\u9489 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT",
+      "topics": [
+        "agent",
+        "coze",
+        "deepseek",
+        "dify",
+        "dingtalk",
+        "discord",
+        "feishu",
+        "kook",
+        "langbot",
+        "lark"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_monthly"
+      ]
+    },
+    {
+      "repo": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "license_class": "PERMISSIVE",
+      "stars": 28404,
+      "forks": 2229,
+      "pushed": "2026-12-31",
+      "description": "See, listen, and speak while thinking and acting.",
+      "topics": [
+        "minicpm",
+        "minicpm-o",
+        "minicpm-v",
+        "multi-modal"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_daily"
+      ]
+    },
+    {
+      "repo": "Wan-Video/Wan2.2",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "license_class": "PERMISSIVE",
+      "stars": 21940,
+      "forks": 3138,
+      "pushed": "2026-09-21",
+      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "topics": [
+        "aigc",
+        "video-generation"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_monthly"
+      ]
+    },
+    {
+      "repo": "HeyPuter/everything",
+      "url": "https://github.com/HeyPuter/everything",
+      "lang": "JavaScript",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 19651,
+      "forks": 1864,
+      "pushed": "2026-12-18",
+      "description": "We're rebuilding and open-sourcing the world\u2019s software from scratch.",
+      "topics": [
+        "adobe",
+        "cad",
+        "microsoft",
+        "office",
+        "photoshop",
+        "saas",
+        "spreadsheet"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_weekly"
+      ]
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "lang": "TypeScript",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 17381,
+      "forks": 1126,
+      "pushed": "2026-12-26",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "launch-video",
+        "motion-design",
+        "remotion"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_monthly"
+      ]
+    },
+    {
+      "repo": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "lang": "Rust",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 15584,
+      "forks": 1134,
+      "pushed": "2027-01-02",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "topics": [
+        "ai-notetaker",
+        "byok",
+        "gpui",
+        "local-first",
+        "mcp",
+        "meeting-notes",
+        "notetaking",
+        "open-source",
+        "privacy",
+        "rust"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_monthly"
+      ]
+    },
+    {
+      "repo": "MengTo/Skills",
+      "url": "https://github.com/MengTo/Skills",
+      "lang": "HTML",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 15015,
+      "forks": 1517,
+      "pushed": "2026-12-21",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "topics": [],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_monthly"
+      ]
+    },
+    {
+      "repo": "huggingface/speech-to-speech",
+      "url": "https://github.com/huggingface/speech-to-speech",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "license_class": "PERMISSIVE",
+      "stars": 14799,
+      "forks": 1814,
+      "pushed": "2026-12-26",
+      "description": "Build voice agents with open-source models",
+      "topics": [
+        "ai",
+        "assistant",
+        "language-model",
+        "machine-learning",
+        "python",
+        "speech",
+        "speech-synthesis",
+        "speech-to-text",
+        "speech-translation"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_daily"
+      ]
+    },
+    {
+      "repo": "anhao/ai-pose-gallery-zh",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "lang": "TypeScript",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 14029,
+      "forks": 3502,
+      "pushed": "2026-12-29",
+      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin \u2014 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &",
+      "topics": [
+        "ai-art",
+        "character-design",
+        "character-reference",
+        "character-sheet",
+        "chinese",
+        "cloudflare-pages",
+        "cloudflare-workers",
+        "comfyui",
+        "gallery",
+        "gemini"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_weekly"
+      ]
+    },
+    {
+      "repo": "google/osv-scanner",
+      "url": "https://github.com/google/osv-scanner",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "license_class": "PERMISSIVE",
+      "stars": 12684,
+      "forks": 982,
+      "pushed": "2027-01-01",
+      "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+      "topics": [
+        "osv",
+        "osv-scanner",
+        "osv-schema",
+        "scanner",
+        "security-audit",
+        "security-tools",
+        "vulnerability-scanner"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_daily"
+      ]
+    },
+    {
+      "repo": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "lang": "JavaScript",
+      "license": "Apache-2.0",
+      "license_class": "PERMISSIVE",
+      "stars": 12474,
+      "forks": 765,
+      "pushed": "2026-12-24",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "topics": [],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_monthly"
+      ]
+    },
+    {
+      "repo": "jesdga95/basalt",
+      "url": "https://github.com/jesdga95/basalt",
+      "lang": "C++",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 11677,
+      "forks": 2075,
+      "pushed": "2027-01-02",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "topics": [
+        "blackwell",
+        "cuda",
+        "llm-inference",
+        "local-llm",
+        "moe",
+        "nvidia"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_monthly"
+      ]
+    },
+    {
+      "repo": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "lang": "Python",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 9975,
+      "forks": 1247,
+      "pushed": "2026-12-29",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content en",
+      "topics": [
+        "agent-skill",
+        "agent-skills",
+        "ai-agents",
+        "ai-content",
+        "ai-marketing",
+        "anthropic",
+        "awesome-claude",
+        "claude-code",
+        "claude-skills",
+        "content-creation"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_weekly"
+      ]
+    },
+    {
+      "repo": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "lang": "Go",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 9175,
+      "forks": 621,
+      "pushed": "2027-01-02",
+      "description": "\ud83e\ude93 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "topics": [
+        "concurrency",
+        "dag",
+        "distributed",
+        "distributed-systems",
+        "durable-execution",
+        "event-driven",
+        "fastapi",
+        "golang",
+        "nodejs",
+        "python"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_daily"
+      ]
+    },
+    {
+      "repo": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "license_class": "PERMISSIVE",
+      "stars": 9096,
+      "forks": 902,
+      "pushed": "2027-01-02",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "topics": [
+        "cuda",
+        "differentiable-programming",
+        "gpu",
+        "gpu-acceleration",
+        "nvidia",
+        "nvidia-warp",
+        "python"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_weekly"
+      ]
+    },
+    {
+      "repo": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "lang": "Python",
+      "license": "Apache-2.0",
+      "license_class": "PERMISSIVE",
+      "stars": 8989,
+      "forks": 867,
+      "pushed": "2026-12-18",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "topics": [
+        "gemini",
+        "gemini-api",
+        "skills"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_monthly"
+      ]
+    },
+    {
+      "repo": "t8y2/motty",
+      "url": "https://github.com/t8y2/motty",
+      "lang": "Go",
+      "license": "Apache-2.0",
+      "license_class": "PERMISSIVE",
+      "stars": 6980,
+      "forks": 632,
+      "pushed": "2027-01-01",
+      "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window \u2014 Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+      "topics": [
+        "ai-assistant",
+        "docker",
+        "golang",
+        "homelab",
+        "nas",
+        "native",
+        "port-forwarding",
+        "rdp",
+        "self-hosted",
+        "sftp"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_daily"
+      ]
+    },
+    {
+      "repo": "wondelai/skills",
+      "url": "https://github.com/wondelai/skills",
+      "lang": "Shell",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 5111,
+      "forks": 455,
+      "pushed": "2027-01-01",
+      "description": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
+      "topics": [
+        "agent-plugins",
+        "agent-skills",
+        "ai-skills",
+        "business",
+        "claude-code",
+        "claude-code-marketplace",
+        "claude-code-plugin",
+        "claude-code-skills",
+        "claude-plugins",
+        "claude-skills"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_monthly"
+      ]
+    },
+    {
+      "repo": "artemnovitckii/claude-animation-skills",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills",
+      "lang": "HTML",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 5052,
+      "forks": 779,
+      "pushed": "2026-12-14",
+      "description": "Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea.",
+      "topics": [
+        "animation",
+        "claude-code",
+        "claude-skills",
+        "hyperframes",
+        "low-poly",
+        "motion-graphics",
+        "reels",
+        "threejs",
+        "voxel"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_monthly"
+      ]
+    },
+    {
+      "repo": "Gamer92000/echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "lang": "C",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 4961,
+      "forks": 440,
+      "pushed": "2027-01-02",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiro",
+      "topics": [
+        "assist",
+        "echo-dot",
+        "esphome-api",
+        "home-assistant",
+        "music-assistant",
+        "sendspin",
+        "voice-assistant"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_weekly"
+      ]
+    },
+    {
+      "repo": "poteto/noodle",
+      "url": "https://github.com/poteto/noodle",
+      "lang": "Go",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 4817,
+      "forks": 429,
+      "pushed": "2026-03-19",
+      "description": "Orchestrate agents using skills",
+      "topics": [],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_weekly"
+      ]
+    },
+    {
+      "repo": "opensetlabs/openset-llm",
+      "url": "https://github.com/opensetlabs/openset-llm",
+      "lang": "Python",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 2164,
+      "forks": 335,
+      "pushed": "2026-12-09",
+      "description": "Fast local LLM inference on plain CPUs. No GPU, 8 GB of RAM. OpenAI-compatible server.",
+      "topics": [
+        "ai",
+        "avx512",
+        "cpu-inference",
+        "edge-ai",
+        "gguf",
+        "inference-engine",
+        "llama-cpp",
+        "llm",
+        "llm-inference",
+        "local-ai"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_daily"
+      ]
+    },
+    {
+      "repo": "realMatthewhsu/folkbench-mcp",
+      "url": "https://github.com/realMatthewhsu/folkbench-mcp",
+      "lang": "TypeScript",
+      "license": "Apache-2.0",
+      "license_class": "PERMISSIVE",
+      "stars": 1398,
+      "forks": 132,
+      "pushed": "2026-12-29",
+      "description": "Folkbench MCP \u670d\u52a1\u5668\uff08MCP Server\uff09\uff5c\u5728 Claude Code\u3001Codex\u3001Cursor \u548c VS Code \u4e2d\u67e5 AI API \u4e2d\u8f6c\u7ad9\u63a8\u8350\u4e0e\u6d4b\u8bc4\u3002GPT\u3001Claude\u3001Gemini \u4e2d\u8f6c\u7ad9\u54ea\u4e2a\u597d\uff1f\u7528\u4e2d\u8f6c\u6d4b\u8bc4\u5de5\u5177\u6309\u6a21\u578b\u67e5\u4e2d\u8f6c\u7ad9\u6392\u540d\u3001\u53ef\u7528\u7387\u3001\u9996\u5b57\u5ef6\u8fdf\u548c\u964d\u667a\u68c0\u6d4b\u8bb0\u5f55\u3002\u60f3\u627e\u4fbf\u5b9c\u4e2d\u8f6c\u7ad9\uff1f\u6309 Token \u7528\u91cf\u505a\u4e2d\u8f6c\u7ad9\u4ef7\u683c\u5bf9\u6bd4\uff0c\u67e5\u770b API \u4ef7\u683c\u548c\u9884\u4f30\u8d39\u7528\u3002\u652f\u6301\u4e2d\u8f6c\u7ad9\u6bd4\u4ef7\u3001\u7a33\u5b9a\u6027\u6392\u884c\u699c\u548c\u6210\u672c\u6392\u884c\u699c\u3002",
+      "topics": [
+        "agent-skills",
+        "ai-api",
+        "api-pricing",
+        "api-relay",
+        "claude-api",
+        "claude-code",
+        "codex",
+        "cursor",
+        "gemini",
+        "leaderboard"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_daily"
+      ]
+    },
+    {
+      "repo": "CircuitGuide/MFG-Unlocker-DLSS",
+      "url": "https://github.com/CircuitGuide/MFG-Unlocker-DLSS",
+      "lang": "C++",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 1376,
+      "forks": 204,
+      "pushed": "2026-12-29",
+      "description": "MFG. DLSS Multi Frame Generation Unlock and controls for any supported MFG title on RTX series GPUs",
+      "topics": [
+        "dlss-4-5",
+        "dlss-5-amd",
+        "dlss-5-download",
+        "dlss-5-game",
+        "dlss-5-swapper-download",
+        "dlss-frame-generation",
+        "dlss4",
+        "dlss5-amd",
+        "dlss5-mod",
+        "dlss5-neural-rendering"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_yearly"
+      ]
+    },
+    {
+      "repo": "mattpocock/cookout",
+      "url": "https://github.com/mattpocock/cookout",
+      "lang": "TypeScript",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 1061,
+      "forks": 62,
+      "pushed": "2027-01-02",
+      "description": "",
+      "topics": [],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_monthly"
+      ]
+    },
+    {
+      "repo": "openindo/openindo.com",
+      "url": "https://github.com/openindo/openindo.com",
+      "lang": "JavaScript",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 848,
+      "forks": 8,
+      "pushed": "2027-01-02",
+      "description": "Free developer domains (.indo.dev), Anycast DNS, Custom NS, RDAP/WHOIS, MCP for AI agents & 259+ free tiers. Powered by indo.domains.",
+      "topics": [
+        "ai-agents",
+        "awesome-list",
+        "catalog",
+        "developer-domain",
+        "developer-tools",
+        "domain-registration",
+        "domains",
+        "free-domain",
+        "free-domains",
+        "free-subdomain"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_daily"
+      ]
+    },
+    {
+      "repo": "harshabuddala/bloodytube",
+      "url": "https://github.com/harshabuddala/bloodytube",
+      "lang": "Kotlin",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 503,
+      "forks": 40,
+      "pushed": "2027-01-01",
+      "description": "YouTube and YouTube Music in one small, fast app for Mac, Android and Linux. Written in Blood.",
+      "topics": [
+        "android",
+        "blood-lang",
+        "linux",
+        "macos",
+        "music-player",
+        "open-source",
+        "video-player",
+        "youtube",
+        "youtube-music"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_daily"
+      ]
+    },
+    {
+      "repo": "marinaeconomiccollar/R0b-r-n-cheat",
+      "url": "https://github.com/marinaeconomiccollar/R0b-r-n-cheat",
+      "lang": "-",
+      "license": "MIT",
+      "license_class": "PERMISSIVE",
+      "stars": 188,
+      "forks": 40,
+      "pushed": "2027-01-01",
+      "description": "",
+      "topics": [
+        "download-rob-run-cheat",
+        "guide-rob-run",
+        "install-rob-run-cheat-latest",
+        "rob-ron-wallhack",
+        "rob-run-aim-presets",
+        "rob-run-cheat-latest-setup",
+        "rob-run-cheat-x64"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_daily"
+      ]
+    },
+    {
+      "repo": "dex-ovo-studio/RescueKit",
+      "url": "https://github.com/dex-ovo-studio/RescueKit",
+      "lang": "JavaScript",
+      "license": "Apache-2.0",
+      "license_class": "PERMISSIVE",
+      "stars": 108,
+      "forks": 9,
+      "pushed": "2027-01-01",
+      "description": "A configurable website and native WeChat Mini Program for volunteer teams, with a self-hosted application and review service.",
+      "topics": [
+        "community",
+        "nodejs",
+        "nonprofit",
+        "react",
+        "rescue",
+        "self-hosted",
+        "sqlite",
+        "starter-template",
+        "typescript",
+        "volunteer-management"
+      ],
+      "disposition": "CANDIDATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_daily"
+      ]
+    },
+    {
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "lang": "Rust",
+      "license": "GPL-2.0",
+      "license_class": "COPYLEFT_ISOLATE",
+      "stars": 9750,
+      "forks": 656,
+      "pushed": "2027-01-01",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-p",
+      "topics": [
+        "ad10x",
+        "ada",
+        "ampere",
+        "ga10x",
+        "gpc",
+        "gpu-unlock",
+        "linux",
+        "nv-uefi-unlocker",
+        "nvidia-gpu",
+        "rebar"
+      ],
+      "disposition": "COPYLEFT_ISOLATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_daily",
+        "trendshift_weekly",
+        "trendshift_monthly",
+        "trendshift_yearly",
+        "github_daily"
+      ]
+    },
+    {
+      "repo": "odysseus-dev/odysseus",
+      "url": "https://github.com/odysseus-dev/odysseus",
+      "lang": "Python",
+      "license": "AGPL-3.0",
+      "license_class": "COPYLEFT_ISOLATE",
+      "stars": 98801,
+      "forks": 2353,
+      "pushed": "2027-01-02",
+      "description": "Self-hosted AI workspace.",
+      "topics": [],
+      "disposition": "COPYLEFT_ISOLATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_daily",
+        "trendshift_monthly",
+        "trendshift_yearly"
+      ]
+    },
+    {
+      "repo": "zzzgydi/verge",
+      "url": "https://github.com/zzzgydi/verge",
+      "lang": "Rust",
+      "license": "GPL-3.0",
+      "license_class": "COPYLEFT_ISOLATE",
+      "stars": 2162,
+      "forks": 120,
+      "pushed": "2027-01-01",
+      "description": "A native desktop proxy and network controller for traffic routing, network diagnostics, and HTTP(S) inspection. Built with Rust and GPUI.",
+      "topics": [
+        "clash",
+        "gpui",
+        "http-proxy",
+        "mcp-server",
+        "mihomo",
+        "network-diagnostics",
+        "proxy-client",
+        "rust"
+      ],
+      "disposition": "COPYLEFT_ISOLATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_daily",
+        "trendshift_monthly",
+        "trendshift_yearly"
+      ]
+    },
+    {
+      "repo": "koalabrezo/ValEngine",
+      "url": "https://github.com/koalabrezo/ValEngine",
+      "lang": "C++",
+      "license": "GPL-3.0",
+      "license_class": "COPYLEFT_ISOLATE",
+      "stars": 803,
+      "forks": 237,
+      "pushed": "2027-01-02",
+      "description": "Free, open-source, fan-made VALORANT trainer with its own engine.",
+      "topics": [],
+      "disposition": "COPYLEFT_ISOLATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_daily",
+        "trendshift_monthly",
+        "trendshift_yearly"
+      ]
+    },
+    {
+      "repo": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "lang": "Python",
+      "license": "NOASSERTION",
+      "license_class": "REVIEW_LICENSE",
+      "stars": 91039,
+      "forks": 7311,
+      "pushed": "2027-01-02",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "topics": [
+        "ai4science",
+        "document-analysis",
+        "docx",
+        "extract-data",
+        "iwork",
+        "layout-analysis",
+        "ocr",
+        "parser",
+        "pdf",
+        "pdf-converter"
+      ],
+      "disposition": "WATCHLIST",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_weekly",
+        "github_weekly"
+      ]
+    },
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "lang": "Dart",
+      "license": "AGPL-3.0",
+      "license_class": "COPYLEFT_ISOLATE",
+      "stars": 88892,
+      "forks": 3635,
+      "pushed": "2027-01-01",
+      "description": "dsh-go \u2014 DeepSeek Harness Claude Code Codex Antigravity\u7b49Agent\u88c5\u8fdb\u53e3\u888b\uff1a\u624b\u673a\u672c\u673a\u8fd0\u884c\uff0c\u4e5f\u80fd\u9065\u63a7\u4f60\u7684\u7535\u8111\u3002",
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter"
+      ],
+      "disposition": "COPYLEFT_ISOLATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_yearly",
+        "github_monthly"
+      ]
+    },
+    {
+      "repo": "BaaRai/ARTEX",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "lang": "Go",
+      "license": "AGPL-3.0",
+      "license_class": "COPYLEFT_ISOLATE",
+      "stars": 61935,
+      "forks": 22378,
+      "pushed": "2027-01-02",
+      "description": "Self-hosted autonomous penetration testing platform with replayable proof bundles, deterministic Go verifiers, and isolated sandboxes.",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp"
+      ],
+      "disposition": "COPYLEFT_ISOLATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_weekly",
+        "github_monthly"
+      ]
+    },
+    {
+      "repo": "DavidHDev/react-bits",
+      "url": "https://github.com/DavidHDev/react-bits",
+      "lang": "JavaScript",
+      "license": "NOASSERTION",
+      "license_class": "REVIEW_LICENSE",
+      "stars": 56784,
+      "forks": 2963,
+      "pushed": "2027-01-01",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "topics": [
+        "3d",
+        "animations",
+        "component-library",
+        "components",
+        "components-library",
+        "components-react",
+        "css-animations",
+        "javascript",
+        "react",
+        "react-components"
+      ],
+      "disposition": "WATCHLIST",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_daily",
+        "github_daily"
+      ]
+    },
+    {
+      "repo": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "lang": "TypeScript",
+      "license": "UNKNOWN",
+      "license_class": "REVIEW_LICENSE",
+      "stars": 34454,
+      "forks": 3667,
+      "pushed": "2027-01-01",
+      "description": "Cursor plugin specification and official plugins",
+      "topics": [],
+      "disposition": "WATCHLIST",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_weekly",
+        "github_monthly"
+      ]
+    },
+    {
+      "repo": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "lang": "TypeScript",
+      "license": "NOASSERTION",
+      "license_class": "REVIEW_LICENSE",
+      "stars": 10351,
+      "forks": 734,
+      "pushed": "2027-01-01",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "topics": [
+        "3d",
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "bevy",
+        "claude-code",
+        "game-engine",
+        "gpu",
+        "linux",
+        "macos"
+      ],
+      "disposition": "WATCHLIST",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_weekly",
+        "github_weekly"
+      ]
+    },
+    {
+      "repo": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "lang": "Rust",
+      "license": "NOASSERTION",
+      "license_class": "REVIEW_LICENSE",
+      "stars": 5485,
+      "forks": 562,
+      "pushed": "2027-01-02",
+      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "topics": [
+        "adb",
+        "android",
+        "android-emulator",
+        "arm64",
+        "emulator",
+        "jit",
+        "lightweight",
+        "low-memory",
+        "rust",
+        "webassembly"
+      ],
+      "disposition": "WATCHLIST",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_daily",
+        "trendshift_weekly"
+      ]
+    },
+    {
+      "repo": "Gridthemold34/Rob-Run-Cheats",
+      "url": "https://github.com/Gridthemold34/Rob-Run-Cheats",
+      "lang": "Shell",
+      "license": "UNKNOWN",
+      "license_class": "REVIEW_LICENSE",
+      "stars": 1491,
+      "forks": 189,
+      "pushed": "2026-12-31",
+      "description": "Rob Run Rob Run Rob Run Rob Run RobRun RobRun RobRun RobRun RobRun",
+      "topics": [
+        "guide-rob-run",
+        "install-rob-run-cheat-latest",
+        "rob-radar",
+        "rob-ron-wallhack",
+        "rob-run-aim-presets",
+        "rob-run-cheat-esp",
+        "rob-run-cheat-overlay",
+        "rob-run-cheat-windows-11",
+        "rob-run-cheat-x64",
+        "rob-run-esp-2026"
+      ],
+      "disposition": "WATCHLIST",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_monthly",
+        "trendshift_yearly"
+      ]
+    },
+    {
+      "repo": "starwalkercolumn/valorant-menu",
+      "url": "https://github.com/starwalkercolumn/valorant-menu",
+      "lang": "HTML",
+      "license": "UNKNOWN",
+      "license_class": "REVIEW_LICENSE",
+      "stars": 1469,
+      "forks": 0,
+      "pushed": "2026-12-31",
+      "description": "",
+      "topics": [
+        "val-wallhack",
+        "valorant-aim-hack-v2",
+        "valorant-aimbot-2026-v2",
+        "valorant-cheat-2026"
+      ],
+      "disposition": "FLAG_SUSPICIOUS",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_monthly",
+        "trendshift_yearly"
+      ]
+    },
+    {
+      "repo": "achimala/superdream",
+      "url": "https://github.com/achimala/superdream",
+      "lang": "Swift",
+      "license": "NOASSERTION",
+      "license_class": "REVIEW_LICENSE",
+      "stars": 893,
+      "forks": 228,
+      "pushed": "2027-01-02",
+      "description": "An iOS emulator that gives classic games modern graphics.",
+      "topics": [],
+      "disposition": "WATCHLIST",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_monthly",
+        "trendshift_yearly"
+      ]
+    },
+    {
+      "repo": "firecrawl/firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "lang": "TypeScript",
+      "license": "AGPL-3.0",
+      "license_class": "COPYLEFT_ISOLATE",
+      "stars": 228434,
+      "forks": 11928,
+      "pushed": "2027-01-02",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-crawler",
+        "ai-scraping",
+        "ai-search",
+        "crawler",
+        "data-extraction",
+        "html-to-markdown",
+        "llm",
+        "markdown"
+      ],
+      "disposition": "COPYLEFT_ISOLATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_daily"
+      ]
+    },
+    {
+      "repo": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "lang": "TypeScript",
+      "license": "AGPL-3.0",
+      "license_class": "COPYLEFT_ISOLATE",
+      "stars": 56511,
+      "forks": 6656,
+      "pushed": "2026-12-30",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "topics": [
+        "ai-penetration-testing",
+        "ai-security",
+        "api-security",
+        "appsec",
+        "ci-cd",
+        "cybersecurity",
+        "devsecops",
+        "ethical-hacking",
+        "offensive-security",
+        "owasp"
+      ],
+      "disposition": "COPYLEFT_ISOLATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_daily"
+      ]
+    },
+    {
+      "repo": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "lang": "Rust",
+      "license": "AGPL-3.0",
+      "license_class": "COPYLEFT_ISOLATE",
+      "stars": 47630,
+      "forks": 1515,
+      "pushed": "2027-01-01",
+      "description": "\u73b0\u4ee3 Windows \u4efb\u52a1\u7ba1\u7406\u5668 \u00b7 A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "topics": [
+        "gpui",
+        "process-manager",
+        "rust",
+        "system-monitor",
+        "task-manager",
+        "windows",
+        "windows-11"
+      ],
+      "disposition": "COPYLEFT_ISOLATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_weekly"
+      ]
+    },
+    {
+      "repo": "mksglu/context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "lang": "JavaScript",
+      "license": "NOASSERTION",
+      "license_class": "REVIEW_LICENSE",
+      "stars": 45654,
+      "forks": 3003,
+      "pushed": "2027-01-02",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI a",
+      "topics": [
+        "antigravity",
+        "claude",
+        "claude-code",
+        "claude-code-hooks",
+        "claude-code-plugins",
+        "claude-code-skill",
+        "codex",
+        "codex-cli",
+        "context-mode",
+        "copilot"
+      ],
+      "disposition": "WATCHLIST",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_monthly"
+      ]
+    },
+    {
+      "repo": "Koimsurai/Arke",
+      "url": "https://github.com/Koimsurai/Arke",
+      "lang": "Rust",
+      "license": "AGPL-3.0",
+      "license_class": "COPYLEFT_ISOLATE",
+      "stars": 34628,
+      "forks": 1327,
+      "pushed": "2026-12-31",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "topics": [
+        "file-explorer",
+        "file-manager",
+        "gpui",
+        "rust",
+        "windows",
+        "windows-11"
+      ],
+      "disposition": "COPYLEFT_ISOLATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_weekly"
+      ]
+    },
+    {
+      "repo": "togg53192-cmd/jailbreaks",
+      "url": "https://github.com/togg53192-cmd/jailbreaks",
+      "lang": "-",
+      "license": "UNKNOWN",
+      "license_class": "REVIEW_LICENSE",
+      "stars": 33862,
+      "forks": 6956,
+      "pushed": "2026-12-26",
+      "description": "LIST OF ALL MY JAILBREAKS",
+      "topics": [],
+      "disposition": "WATCHLIST",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_weekly"
+      ]
+    },
+    {
+      "repo": "fursonek/smooth",
+      "url": "https://github.com/fursonek/smooth",
+      "lang": "Rust",
+      "license": "GPL-3.0",
+      "license_class": "COPYLEFT_ISOLATE",
+      "stars": 15546,
+      "forks": 1685,
+      "pushed": "2027-01-01",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "topics": [],
+      "disposition": "COPYLEFT_ISOLATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_weekly"
+      ]
+    },
+    {
+      "repo": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "lang": "JavaScript",
+      "license": "UNKNOWN",
+      "license_class": "REVIEW_LICENSE",
+      "stars": 13835,
+      "forks": 1598,
+      "pushed": "2026-12-23",
+      "description": "OpenAI Plugins",
+      "topics": [],
+      "disposition": "WATCHLIST",
+      "untrusted_external_data": true,
+      "sources": [
+        "github_monthly"
+      ]
+    },
+    {
+      "repo": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "lang": "C++",
+      "license": "GPL-3.0",
+      "license_class": "COPYLEFT_ISOLATE",
+      "stars": 5325,
+      "forks": 399,
+      "pushed": "2027-01-02",
+      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "topics": [
+        "android",
+        "arm64",
+        "compatibility-layer",
+        "direct3d",
+        "emulation",
+        "kernel",
+        "nt-kernel",
+        "vulkan",
+        "windows",
+        "windows-11"
+      ],
+      "disposition": "COPYLEFT_ISOLATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_weekly"
+      ]
+    },
+    {
+      "repo": "NarYuki/Droidmony",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "lang": "Kotlin",
+      "license": "AGPL-3.0",
+      "license_class": "COPYLEFT_ISOLATE",
+      "stars": 3658,
+      "forks": 340,
+      "pushed": "2027-01-01",
+      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "topics": [],
+      "disposition": "COPYLEFT_ISOLATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_weekly"
+      ]
+    },
+    {
+      "repo": "chayanforyou/OpenScanner",
+      "url": "https://github.com/chayanforyou/OpenScanner",
+      "lang": "Kotlin",
+      "license": "GPL-3.0",
+      "license_class": "COPYLEFT_ISOLATE",
+      "stars": 425,
+      "forks": 59,
+      "pushed": "2027-01-01",
+      "description": "A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account, no ads.",
+      "topics": [
+        "android",
+        "compose-multiplatform",
+        "document-scanner",
+        "ios",
+        "kotlin",
+        "kotlin-multiplatform",
+        "ocr",
+        "offline",
+        "opencv",
+        "pdf"
+      ],
+      "disposition": "COPYLEFT_ISOLATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_daily"
+      ]
+    },
+    {
+      "repo": "examslice/examslice",
+      "url": "https://github.com/examslice/examslice",
+      "lang": "TypeScript",
+      "license": "NOASSERTION",
+      "license_class": "REVIEW_LICENSE",
+      "stars": 212,
+      "forks": 23,
+      "pushed": "2027-01-02",
+      "description": "Local-first WebGPU/CPU (WASM) exam splitting & nesting engine in the browser \u00b7 \u96f6\u540e\u7aef\u6d4f\u89c8\u5668\u672c\u5730\u8bd5\u5377\u5207\u9898\u4e0e\u591a\u7ea7\u5d4c\u5957\u5f15\u64ce\uff08\u652f\u6301\u53cc\u680f/\u4e09\u680f/65-35 \u6559\u8f85\uff09",
+      "topics": [
+        "computer-vision",
+        "document-layout",
+        "edtech",
+        "exam-splitting",
+        "layout-analysis",
+        "local-first",
+        "ocr",
+        "onnx",
+        "onnxruntime-web",
+        "pdf"
+      ],
+      "disposition": "WATCHLIST",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_daily"
+      ]
+    },
+    {
+      "repo": "Boulevardaamend/kmslabrr",
+      "url": "https://github.com/Boulevardaamend/kmslabrr",
+      "lang": "Go",
+      "license": "UNKNOWN",
+      "license_class": "REVIEW_LICENSE",
+      "stars": 138,
+      "forks": 0,
+      "pushed": "2027-01-01",
+      "description": "",
+      "topics": [
+        "key-management-system",
+        "kms-auto-free-install",
+        "kms-auto-tools",
+        "oci-kms",
+        "office-2026-activation-tool",
+        "office365-activated",
+        "ohook",
+        "tech-governance",
+        "windows-console-tools"
+      ],
+      "disposition": "FLAG_SUSPICIOUS",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_daily"
+      ]
+    },
+    {
+      "repo": "Pominis/pominis",
+      "url": "https://github.com/Pominis/pominis",
+      "lang": "JavaScript",
+      "license": "AGPL-3.0",
+      "license_class": "COPYLEFT_ISOLATE",
+      "stars": 122,
+      "forks": 23,
+      "pushed": "2027-01-01",
+      "description": "The open source AI studio for interactive series: write one sentence, make a series people can play, and let viewers decide what happens next.",
+      "topics": [
+        "agent-skills",
+        "ai-video",
+        "branching-narrative",
+        "claude-code",
+        "codex",
+        "interactive-fiction",
+        "interactive-story",
+        "interactive-video",
+        "story-format",
+        "storytelling"
+      ],
+      "disposition": "COPYLEFT_ISOLATE",
+      "untrusted_external_data": true,
+      "sources": [
+        "trendshift_daily"
+      ]
+    }
+  ]
+}

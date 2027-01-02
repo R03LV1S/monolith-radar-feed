@@ -1,10 +1,18 @@
 {
   "schema": "monolith.radar_feed_index/1",
-  "updated_utc": "2027-01-01T03:26:04.244295Z",
+  "updated_utc": "2027-01-02T03:00:03.347886Z",
   "schedule": "23:00 UTC",
   "untrusted_external_data": true,
-  "days_available": 7,
+  "days_available": 8,
   "digests": [
+    {
+      "date_utc": "2027-01-02",
+      "total_scanned": 94,
+      "enriched": 94,
+      "candidate_count": 66,
+      "json_path": "feeds/2027-01-02.json",
+      "md_path": "feeds/2027-01-02.md"
+    },
     {
       "date_utc": "2027-01-01",
       "total_scanned": 73,
